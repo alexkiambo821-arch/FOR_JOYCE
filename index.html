@@ -200,7 +200,58 @@ line-height:1.8;
 color:#ddd;
 
 }
+/* Existing CSS above... */
 
+/* ================= HERO ================= */
+
+.hero{
+    max-width:900px;
+    margin:auto;
+    padding-top:30px;
+    animation:fadeUp 1.5s;
+}
+
+.hero-photo{
+    width:230px;
+    height:230px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid gold;
+    box-shadow:0 0 35px rgba(255,215,0,.5);
+    margin-bottom:30px;
+    transition:.5s;
+}
+
+.hero-photo:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 50px rgba(255,215,0,.9);
+}
+
+.hero h1{
+    font-family:'Cinzel',serif;
+    font-size:52px;
+    color:#FFD700;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    line-height:1.9;
+    color:#eeeeee;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+</style>
 </style>
 
 </head>
@@ -243,22 +294,35 @@ Open My Heart ❤️
 
 <section id="main">
 
+<div class="hero">
+
+<img src="joyce1.jpg" class="hero-photo">
+
 <h1>
 
-Happy Girlfriends' Day Joyce ❤️
+Happy Girlfriends' Day
+
+<br>
+
+Joyce ❤️
 
 </h1>
 
 <p>
 
-Welcome...
+Some people enter our lives without making any noise...
 
-This is only the beginning of a little surprise made especially for you.
+Yet somehow they become one of the most beautiful parts of our thoughts.
+
+Today isn't just another day.
+
+It's my little way of celebrating someone truly amazing.
 
 </p>
 
-</section>
+</div>
 
+</section>
 <script>
 
 function openWebsite(){
