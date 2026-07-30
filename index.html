@@ -250,6 +250,14 @@ color:#ddd;
         transform:translateY(0);
     }
 }
+    </section>
+    <section id="letter">
+
+<h1>💌 A Little Message For You</h1>
+
+<p id="typing"></p>
+
+</section>
 /* ================= PETALS ================= */
 
 #petals,
@@ -314,6 +322,43 @@ transform:translateY(110vh) rotate(360deg);
 opacity:0;
 
 }
+
+}
+    /* ================= LOVE LETTER ================= */
+
+#letter{
+
+padding:100px 25px;
+
+text-align:center;
+
+}
+
+#letter h1{
+
+font-family:'Cinzel',serif;
+
+color:#FFD700;
+
+font-size:42px;
+
+margin-bottom:40px;
+
+}
+
+#typing{
+
+max-width:850px;
+
+margin:auto;
+
+font-size:22px;
+
+line-height:2;
+
+color:#f2f2f2;
+
+min-height:280px;
 
 }
 </style>
@@ -398,7 +443,8 @@ document.getElementById("main").style.display="block";
 
 startPetals();
 startSparkles();
-
+typeletter();
+    
 }
 
 function startPetals(){
@@ -444,7 +490,39 @@ setTimeout(()=>spark.remove(),8000);
 },700);
 
 }
+const message = `
 
+Dear Joyce,
+
+Happy Girlfriends' Day. 🌹
+
+I don't know if you realize it, but your smile has a way of making the world feel a little brighter.
+
+The kindness you show, the warmth you carry, and the way you treat people are qualities that quietly stand out.
+
+This little website isn't meant to impress you with fancy code—it's simply my way of saying that I appreciate the wonderful person you are.
+
+I hope today brings you happiness, plenty of smiles, and a reminder that you're valued.
+
+— Alex ❤️
+
+`;
+
+let index = 0;
+
+function typeLetter(){
+
+if(index < message.length){
+
+document.getElementById("typing").innerHTML += message.charAt(index);
+
+index++;
+
+setTimeout(typeLetter,40);
+
+}
+
+}
 </script>
 </body>
 
